@@ -8,6 +8,7 @@ Features
   * Automatic layout adjustment
   * Auto-scaling of axis values
   * Linear, Log, and Time axes
+  * Sparklines
   * 2 APIs: one simpler, one more flexible
   * Extensible to support new plot types and new layouts
   * Rendering to PNG, PS, SVG and PDF files as well as GTK windows (and potentially other cairo backends) 
