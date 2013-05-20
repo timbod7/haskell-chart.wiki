@@ -27,7 +27,7 @@ The "simple" API is straightforward to use directly from the ghci REPL. For exam
 
 will produce a chart in a window:
 
-[![](images/example0.png)](example0.html]
+[![](images/example0.png)](example0.html)
 
 Standard API
 ------------
