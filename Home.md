@@ -14,6 +14,7 @@ Features
 
 Examples
 ========
+[Example 0](example0)
 
 Simple API
 ----------
