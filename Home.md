@@ -14,7 +14,6 @@ Features
 
 Examples
 ========
-[Example 0](example0)
 
 Simple API
 ----------
@@ -28,15 +27,15 @@ The "simple" API is straightforward to use directly from the ghci REPL. For exam
 
 will produce a chart in a window:
 
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example0.png)](example0)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example0.png)](wiki/example0)
 
 Standard API
 ------------
 
 (Click on the example to enlarge and view it's haskell source)
 
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example1_small.png)](example1)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example2_small.png)](example2)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example1_small.png)](wiki/example1)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example2_small.png)](wiki/example2)
 
 Documentation
 =============
