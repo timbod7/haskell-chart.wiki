@@ -5,57 +5,42 @@ This chart:
 was produced by this code:
 
 ```Haskell
--- WARNING - this example code is for v0.8 library, and has not been
--- updated to match the current API. See tests/test.hs in the distribution
--- for an up to date version.
+module Test3 where
 
-import System.Time
-import qualified Graphics.Rendering.Cairo as C
 import Graphics.Rendering.Chart
-import Graphics.Rendering.Chart.Gtk
-import Prices
+import Data.Time.LocalTime
+import Data.Colour
+import Data.Colour.Names
+import Data.Colour.SRGB
+import Data.Accessor
+import System.Environment(getArgs)
+import Prices(prices1)
 
+green1 = opaque $ sRGB 0.5 1 0.5
+blue1 = opaque $ sRGB 0.5 0.5 1
 
-date dd mm yyyy = doubleFromClockTime ct
+chart = toRenderable layout
   where
-    ct = toClockTime CalendarTime {
-    ctYear=yyyy,
-    ctMonth=toEnum (mm-1),
-    ctDay=dd,
-    ctHour=0,
-    ctMin=0,
-    ctSec=0,
-    ctPicosec=0,
-    ctTZ=0,
-    ctWDay=Monday,
-    ctYDay=0,
-    ctTZName="",
-    ctIsDST=False
-    }
+    price1 = plot_fillbetween_style ^= solidFillStyle green1
+           $ plot_fillbetween_values ^= [ (d,(0,v2)) | (d,v1,v2) <- prices1]
+           $ plot_fillbetween_title ^= "price 1"
+           $ defaultPlotFillBetween
+
+    price2 = plot_fillbetween_style ^= solidFillStyle blue1
+           $ plot_fillbetween_values ^= [ (d,(0,v1)) | (d,v1,v2) <- prices1]
+           $ plot_fillbetween_title ^= "price 2"
+           $ defaultPlotFillBetween
+
+    layout = layout1_title ^= "Price History"
+           $ layout1_grid_last ^= True
+ 	   $ layout1_plots ^= [Left (toPlot price1),
+                               Left (toPlot price2)]
+           $ defaultLayout1
 
 
-chart = layout 
-  where
+main1 :: [String] -> IO (PickFn ())
+main1 ["small"]  = renderableToPNGFile chart 320 240 "test3_small.png"
+main1 ["big"]    = renderableToPNGFile chart 800 600 "test3_big.png"
 
-    price1 = defaultPlotFillBetween {
-        plot_fillbetween_style = solidFillStyle (Color 0.5 1 0.5),
-        plot_fillbetween_values = [ (date d m y,(0,v2)) | (d,m,y,v1,v2) <- prices]
-    }
-
-    price2 = defaultPlotFillBetween {
-        plot_fillbetween_style = solidFillStyle (Color 0.5 0.5 1),
-        plot_fillbetween_values = [ (date d m y,(0,v1)) | (d,m,y,v1,v2) <- prices]
-    }
-
-    layout = defaultLayout1 {
-        layout1_title="Price History",                     
-        layout1_horizontal_axes=linkedAxes' (monthsAxis defaultAxis),
-        layout1_vertical_axes=linkedAxes' (autoScaledAxis defaultAxis),
-        layout1_plots = [("price 1", HA_Bottom,VA_Left,(toPlot price1)),
-                         ("price 2", HA_Bottom,VA_Left,(toPlot price2))]
-    }
-
-main = do
-    renderableToWindow (toRenderable chart) 640 480
-    renderableToPNGFile (toRenderable chart) 640 480 "test3.png"
+main = getArgs >>= main1
 ```
