@@ -11,6 +11,7 @@ Features
   * 2 APIs: one simpler, one more flexible
   * Extensible to support new plot types and new layouts
   * Rendering to PNG, PS, SVG and PDF files as well as GTK windows (and potentially other cairo backends) 
+  * "picking support" - the library can map back from device coordinates to chart components and plot coordinates
 
 Examples
 ========
