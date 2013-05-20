@@ -1,7 +1,6 @@
-
 This chart:
 
-![]()
+![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example0.png)
 
 was produced by these ghci commands:
 
