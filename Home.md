@@ -15,8 +15,6 @@ Features
 Examples
 ========
 
-Unfortunately the github wiki renders these images slightly larger than natural size, resulting in blurring. you need to view them directly to see them in their true form.
-
 Simple API
 ----------
 
