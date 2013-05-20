@@ -27,15 +27,15 @@ The "simple" API is straightforward to use directly from the ghci REPL. For exam
 
 will produce a chart in a window:
 
-[![](examples/example0_small.png)](examples/example0.html)
+[![](images/example0.png)](example0.html]
 
 Standard API
 ------------
 
 (Click on the example to enlarge and view it's haskell source)
 
-[![](examples/example1_small.png)](examples/example1.html)
-[![](examples/example2_small.png)](examples/example2.html)
+[![](images/example1_small.png)](example1.html)
+[![](images/example2_small.png)](example2.html)
 
 Documentation
 =============
