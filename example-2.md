@@ -5,31 +5,41 @@ This chart:
 was produced by this code:
 
 ```Haskell
-import Graphics.Rendering.Chart 
-import Graphics.Rendering.Chart.Gtk
+import Data.Time.Calendar 
+import Data.Time.LocalTime
+import Data.Colour.Names
+import Data.Colour
 import Data.Accessor
+import Graphics.Rendering.Chart
+import Graphics.Rendering.Chart.Gtk
+import Prices
 
-chart = layout
+date dd mm yyyy = (LocalTime (fromGregorian (fromIntegral yyyy) mm dd) midnight)
+ok y = (y == 2005) || (y == 2006)
+
+chart = layout 
   where
-    am :: Double -> Double
-    am x = (sin (x*3.14159/45) + 1) / 2 * (sin (x*3.14159/5))
 
-    sinusoid1 = plot_lines_values ^= [[ (x,(am x)) | x <- [0,(0.5)..400]]]
-              $ plot_lines_style  .> line_color ^= blue
-              $ plot_lines_title ^= "am"
-              $ defaultPlotLines
+    price1 = plot_lines_style .> line_color ^= opaque blue
+           $ plot_lines_values ^= [[ ((date d m y), v) | (d,m,y,v,_) <- prices, ok y]]
+           $ plot_lines_title ^= "price 1"
+           $ defaultPlotLines
 
-    sinusoid2 = plot_points_style ^= filledCircles 2 red
-              $ plot_points_values ^= [ (x,(am x)) | x <- [0,7..400]]
-              $ plot_points_title ^= "am points"
-              $ defaultPlotPoints
+    price2 = plot_lines_style .> line_color ^= opaque green
+           $ plot_lines_values ^= [[ ((date d m y), v) | (d,m,y,_,v) <- prices, ok y]]
+           $ plot_lines_title ^= "price 2"
+           $ defaultPlotLines
 
-    layout = layout1_title ^= "Amplitude Modulation"
-           $ layout1_plots ^= [Left (toPlot sinusoid1),
-                               Left (toPlot sinusoid2)]
+    layout = layout1_title ^="Price History"
+           $ layout1_left_axis ^: laxis_override ^= axisGridHide
+           $ layout1_right_axis ^: laxis_override ^= axisGridHide
+           $ layout1_bottom_axis ^: laxis_override ^= axisGridHide
+           $ layout1_plots ^= [Left (toPlot price1),
+                               Right (toPlot price2)]
+           $ layout1_grid_last ^= False
            $ defaultLayout1
 
 main = do
     renderableToWindow (toRenderable chart) 640 480
-    renderableToPNGFile (toRenderable chart) 640 480 "test.png"
+    renderableToPNGFile (toRenderable chart) 640 480 "test2.png"
 ```
