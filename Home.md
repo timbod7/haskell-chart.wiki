@@ -36,6 +36,13 @@ Standard API
 
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example1_small.png)](wiki/example 1)
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example2_small.png)](wiki/example 2)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example3_small.png)](wiki/example 3)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example4_small.png)](wiki/example 4)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example5_small.png)](wiki/example 5)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example6_small.png)](wiki/example 6)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example7_small.png)](wiki/example 7)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example8_small.png)](wiki/example 8)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example9_small.png)](wiki/example 9)
 
 Documentation
 =============
