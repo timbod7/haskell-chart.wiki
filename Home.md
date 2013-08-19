@@ -35,7 +35,7 @@ will produce a chart in a window:
 Standard API
 ------------
 
-(Click on the example to enlarge and view it's haskell source)
+Click on the example to enlarge and view it's haskell source. Note the code samples are for v 1.0 of the library which is expected to be available on hackage by 2013-08-31.
 
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example1_small.png)](wiki/example 1)
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example2_small.png)](wiki/example 2)
