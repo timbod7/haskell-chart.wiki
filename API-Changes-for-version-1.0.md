@@ -54,6 +54,8 @@ class Default a where
 are provided for each value. Hence in user code where one previously
 wrote `defaultXXX`, one now just writes `def`.
 
+The old names are still available, but marked as deprecated, and will be removed in a future release.
+
 [lens]: http://hackage.haskell.org/packages/archive/lens/1.2/doc/html/Control-Lens.html
 [da]: http://hackage.haskell.org/package/data-accessor
 [lens-info]: https://www.fpcomplete.com/school/pick-of-the-week/basic-lensing
