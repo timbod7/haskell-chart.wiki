@@ -8,6 +8,8 @@ To use one of them you have to import their main module and call their rendering
 Usually `runBackend` function has two parameters. The first is a backend specific environment to configure the backend and the second is a `ChartBackend` instance that contains the rendering instructions to execute. 
 The backend will provide a way to construct a environment for your needs. Cairo and Diagrams both offer a `defaultEnv` function for this purpose.
 
+The environments usually needs to be configured with a `AlignmentFns`. They are used to realign lines and fills in a diagrams to pixels boundaries in case you render to a bitmap. Charts provides the two instances `bitmapAlignmentFns` and `vectorAlignmentFns`. Use the first when rendering to bitmaps (e.g. PNGs) and the second when rendering vector based graphics (e.g. SVG, EPS, PDF).
+
 ## Examples
 
 ### Chart-cairo
