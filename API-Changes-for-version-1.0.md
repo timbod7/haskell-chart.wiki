@@ -7,7 +7,7 @@ Now there is a clean package level separation between the chart core
 and the rendering backend, this is reflected in the imports. Typically
 two imports are required:
 
-```Haskell
+```haskell
 import Graphics.Rendering.Chart
 import Graphics.Rendering.Chart.Backend.Cairo
 ```
@@ -25,7 +25,7 @@ updates a value pointed to by a lens, and standard function
 composition `.`, which composes lens to "point" at subvalues. A simple
 example:
 
-```Haskell
+```haskell
 setLinesBlue :: PlotLines a b -> PlotLines a b
 setLinesBlue = plot_lines_style  . line_color .~ opaque blue
 ```
@@ -39,14 +39,14 @@ The chart library makes available default values of many types to
 reduce the code required to draw a chart. In prior versions, defaults
 have been provided via a constant value, eg:
 
-```Haskell
+```haskell
 defaultPlotLines :: PlotLines x y
 ```
 
 The library now uses [Data.Default.Class][ddc] to give a consistent
 API to defaults. Instances of this typeclass
 
-```Haskell
+```haskell
 class Default a where
     def :: a
 ```
