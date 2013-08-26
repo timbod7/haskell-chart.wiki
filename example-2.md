@@ -4,7 +4,7 @@ This chart:
 
 was produced by this code:
 
-```Haskell
+```haskell
 import System.Environment(getArgs)
 import Data.Colour.Names
 import Data.Colour
