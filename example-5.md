@@ -4,7 +4,7 @@ This chart:
 
 was produced by this code:
 
-```Haskell
+```haskell
 import Graphics.Rendering.Chart 
 import Graphics.Rendering.Chart.Backend.Cairo
 import Data.Default.Class
