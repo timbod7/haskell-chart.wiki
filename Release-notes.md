@@ -59,16 +59,16 @@ The old names are still available, but marked as deprecated, and will be removed
 
 ### New Diagrams backend
 
-Since backends are no separated from the core library we have implemented a backend based on the [Diagrams library][pkg-diagrams-lib]. Details on how to use the new backend can be found [here][use-backends]. This backend the alternative if you don't want to or can't use cairo for rendering.
+Since backends are now separated from the core library we have implemented a backend based on the [Diagrams library][pkg-diagrams-lib]. Details on how to use the new backend can be found [here][use-backends]. This backend is the alternative if you don't want to or can't use cairo for rendering.
 
 The backend is fully functional and supports all of charts, but there are some major drawbacks in the current implementation:
 
 * There are performance issues. Rendering charts with the diagrams backend is notably slower then using the original cairo backend.
 * The size of outputs in formats like SVG, PDF or EPS can be huge (several MB).
 
-These issue come from the use of the [SVGFonts library][pkg-svgfonts] to render and measure text. It is used due to the lack of font metrics in the basic diagrams library. SVGFonts loads paths for each character (or glyph) and composes renders these paths using the diagrams path rendering capabilities. The performance issues are suspected to result from the repeated operations that have to be done on those paths. Outputs are bloated, because the path of bit of text is written to the output separately and thus this information is not shared.
+These issue come from the use of the [SVGFonts library][pkg-svgfonts] to render and measure text. It is used due to the lack of font metrics in the basic diagrams library. SVGFonts loads paths for each character (or glyph), composes them and renders the result using the diagrams path rendering capabilities. The performance issues are suspected to result from the repeated operations that have to be done on those paths. Outputs are bloated, because the path of each bit of text is written to the output separately and thus the font information is not shared.
 
-There are efforts to fix some of the performance problem and the huge output sizes in the SVG format by embedding the needed font information and enabling to share it again like that.
+There are efforts to fix some of the performance problem and the huge output sizes in the SVG format by embedding the needed font information and enabling to share it again.
 
 [pkg-lens]: http://hackage.haskell.org/packages/archive/lens/1.2/doc/html/Control-Lens.html
 [pkg-da]: http://hackage.haskell.org/package/data-accessor
