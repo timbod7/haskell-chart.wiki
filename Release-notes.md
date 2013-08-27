@@ -13,6 +13,8 @@ import Graphics.Rendering.Chart
 import Graphics.Rendering.Chart.Backend.Cairo
 ```
 
+More information on how to use backends can be found [here][use-backends].
+
 ### Use of Control.Lens
 
 The [Control.Lens][pkg-lens] package has sufficient community acceptance
@@ -31,7 +33,6 @@ setLinesBlue = plot_lines_style  . line_color .~ opaque blue
 ```
 
 There are many more examples in the various test and demo charts.
-More information on how to use backends can be found [here][use-backends].
 
 ### Use of Data.Default
 
