@@ -66,7 +66,7 @@ The backend is fully functional and supports all of charts, but there are some m
 * There are performance issues. Rendering charts with the diagrams backend is notably slower then using the original cairo backend.
 * The size of outputs in formats like SVG, PDF or EPS can be huge (several MB).
 
-These issue come from the use of the [SVGFonts library][pkg-svgfonts] to render and measure text. It is used due to the lack of font metrics in the basic diagrams library. SVGFonts loads paths for each character (or glyph), composes them and renders the result using the diagrams path rendering capabilities. The performance issues are suspected to result from the repeated operations that have to be done on those paths. Outputs are bloated, because the path of each bit of text is written to the output separately and thus the font information is not shared.
+These issue come from the use of the [SVGFonts library][pkg-svgfonts] to render and measure text. It is used due to the lack of font metrics in the basic diagrams library. SVGFonts loads paths for each character (or glyph), composes them and renders the result using the diagrams path rendering capabilities. The performance issues are suspected to result from the repeated operations that have to be done on those paths. Outputs are bloated, because the path of each bit of text is written to the output separately and thus the font information is not shared. This also results in the missing support to select text in SVGs or PDFs.
 
 There are efforts to fix some of the performance problem and the huge output sizes in the SVG format by embedding the needed font information and enabling to share it again.
 
