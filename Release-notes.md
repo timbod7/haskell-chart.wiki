@@ -59,7 +59,7 @@ The old names are still available, but marked as deprecated, and will be removed
 
 ### New Diagrams backend
 
-Since backends are now separated from the core library we have implemented a backend based on the [Diagrams library][pkg-diagrams-lib]. Details on how to use the new backend can be found [here][use-backends]. This backend is the alternative if you don't want to or can't use cairo for rendering.
+Since backends are now separated from the core library we have implemented a backend based on the [Diagrams library][pkg-diagrams-lib]. Details on how to use the new backend can be found [here][use-backends]. This backend is the alternative **if you don't want to or can't use cairo for rendering**.
 
 The backend is fully functional and supports all of charts, but there are some major drawbacks in the current implementation:
 
