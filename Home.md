@@ -4,7 +4,7 @@ A a library for rendering 2D charts from haskell.
 
 ### Plot Types
 A variety of plot types are supported, including line, point, error
-bars and area fill plots. Drawing traditional bar charts and pie
+bars and area fills. Drawing traditional bar charts and pie
 charts is also straightforward. By default, axis scaling and labelling
 is fully automatic, though can be manually overriden. Logarithmic axes
 are also supported.
@@ -15,7 +15,7 @@ New plot types can be easily defined, either directly in user code, or
 contributed as additions to the library.
 
 ### Strongly Typed
-A layout is parametrised in the API by the types of it's axes. Numeric
+A layout is parameterised in the API by the types of it's axes. Numeric
 types are supported, of course, but also DateTime and indexed
 values. Lenses are used to simplify access to the data model.
 
@@ -71,7 +71,7 @@ install the core library and the diagrams backend:
     cabal update
     cabal install chart-diagrams
 
-For the cairo backend, it is recommended to install and testing gtk2hs
+For the cairo backend, it is recommended to install and test gtk2hs
 first.  There are
 [instructions](http://www.haskell.org/haskellwiki/Gtk2Hs/Installation)
 on the haskell wiki. Once that is done, installation of the chart
@@ -103,4 +103,4 @@ Thanks to following for contributing patches:
 
 The [Mailing List](http://projects.haskell.org/cgi-bin/mailman/listinfo/chart).
 
-Patches welcome! 
+Github pull requests welcome! 
