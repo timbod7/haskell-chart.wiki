@@ -20,7 +20,8 @@ types are supported, of course, but also DateTime and indexed
 values. Lenses are used to simplify access to the data model.
 
 ### Abstract Backend
-Rendering is now done through an abstracted backend API. Currently
+Thanks to a successful Google Summer of Code project, rendering is now
+done through an abstracted backend API. Currently
 supported are Cairo and Diagrams, though implementing additional
 backends is straightforward. The cairo backend can render to
 PNG, PS, SVG and PDF files, as well as directly to GTK windows. The
