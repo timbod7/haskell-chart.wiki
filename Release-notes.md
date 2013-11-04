@@ -1,4 +1,60 @@
-## Notes for Version 1.0
+## Version 1.1
+
+Thanks go to Jan Bracker for his summer of code contributions to this
+release.
+
+### Refactored Layout API
+
+Previously there was a single datatype `Layout1` that attempted to
+function both as a single and dual y axis chart. This has now been
+split into two different types:
+
+```haskell
+-- | A Layout value is a single plot area, with single x and y
+--   axes. The title is at the top and the legend at the bottom. It's
+--   parametrized by the types of values to be plotted on the x
+--   and y axes.
+data Layout x y = ...
+
+-- | A LayoutLR value is a single plot area, with an x axis and
+--   independent left and right y axes, with a title at the top;
+--   legend at the bottom. It's parametrized by the types of values
+--   to be plotted on the x and two y axes.
+data LayoutLR x y1 y2 = ...
+```
+
+### More efficient SVG generation with Diagrams
+
+V1.0 of the library rendered all text in SVG files by stroking the
+outlines of the fonts. Whilst simple this resulting in lengthy
+rendering times and large SVG files. This release has an alternative
+SVG rendering mode, where the fonts are embedded in the SVG file, text
+is rendered using the SVG text elements.
+
+### Simplified rendering to files
+
+Both the cairo and diagrams backend now have a simple function to produce
+an output file in different formats. eg from the cairo backend:
+
+```haskell
+data FileFormat = PNG | SVG | PS | PDF
+
+data FileOptions = FileOptions {
+  _fo_size :: (Int,Int),
+  _fo_format :: FileFormat
+}
+
+instance Default FileOptions where
+  def =  FileOptions (800,600) PNG
+
+renderableToFile :: FileOptions -> Renderable a -> FilePath -> IO (PickFn a)
+```
+
+The existing functions to produce files of each type have been
+deprecated. Various low level functions remain to permit more control
+where required.
+
+## Version 1.0
 
 Parts of these notes are based on [this page][api-changes].
 
