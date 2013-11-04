@@ -6,12 +6,15 @@ was produced by this code:
 
 ```haskell
 import System.Environment(getArgs)
-import Graphics.Rendering.Chart 
+import Graphics.Rendering.Chart
 import Data.Colour
 import Data.Colour.Names
 import Data.Default.Class
 import Graphics.Rendering.Chart.Backend.Cairo
 import Control.Lens
+
+setLinesBlue :: PlotLines a b -> PlotLines a b
+setLinesBlue = plot_lines_style  . line_color .~ opaque blue
 
 chart = toRenderable layout
   where
@@ -28,13 +31,10 @@ chart = toRenderable layout
               $ plot_points_title .~ "am points"
               $ def
 
-    layout = layout1_title .~ "Amplitude Modulation"
-           $ layout1_plots .~ [Left (toPlot sinusoid1),
-                               Left (toPlot sinusoid2)]
+    layout = layout_title .~ "Amplitude Modulation"
+           $ layout_plots .~ [toPlot sinusoid1,
+                              toPlot sinusoid2]
            $ def
 
-main1 ["small"]  = renderableToPNGFile chart 320 240 "example1_small.png"
-main1 ["big"]    = renderableToPNGFile chart 800 600 "example1_big.png"
-
-main = getArgs >>= main1
+main = renderableToFile def chart "example1_big.png"
 ```
