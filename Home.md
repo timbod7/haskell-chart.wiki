@@ -62,7 +62,7 @@ various backend combinations.
 
 # Release Notes
 
-* [V1.0](wiki/Release-notes)
+* [V1.0- V1.1](wiki/Release-notes)
 
 # Download and Installation
 
