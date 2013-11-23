@@ -57,7 +57,7 @@ The haddock API documentation is available from hackage:
 * [Chart-cairo](http://hackage.haskell.org/package/Chart-cairo)
 * [Chart-diagrams](http://hackage.haskell.org/package/Chart-diagrams)
 
-There is [a page](wiki/How-to-use-backends) on configuring and usind the
+There is [a page](wiki/How-to-use-backends) on configuring and using the
 various backend combinations.
 
 # Release Notes
