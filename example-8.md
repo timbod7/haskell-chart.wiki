@@ -28,7 +28,7 @@ chart lwidth = toRenderable layout
            $ def
 
     price1 = plot_lines_style .~ lineStyle
-           $ plot_lines_values .~ [[ (d, v) | (d,v,_) <- prices1]]
+           $ plot_lines_values .~ [ [ (d, v) | (d,v,_) <- prices1] ]
            $ plot_lines_title .~ "price 1"
            $ def
 
