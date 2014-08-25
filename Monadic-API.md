@@ -10,7 +10,7 @@ signal xs = [ (x,(sin (x*3.14159/45) + 1) / 2 * (sin (x*3.14159/5))) | x <- xs ]
 main = toFile def "test.png" $ plot $ line "lines" [signal [0,(0.5)..400]]
 ```
 
-The Easy module imports the functions and datatypes for constructing charts, along with a few other necessary 3rd party libs (Control.Lens and Data.Colour). An additional import is required to select the appropriate rendering backend. `line` produces a line chart with the given label and data points. `plot` adds this to the layout under construction. `toFile` from the backend renders the layout to the specified file. `def` specifies to use default rendering parameters. For the cairo backend this means an 800x600 image in PNG format.
+The `Easy` module imports the functions and datatypes for constructing charts, along with a few other necessary 3rd party libs (`Control.Lens` and `Data.Colour`). An additional import is required to select the appropriate rendering backend. `line` produces a line chart with the given label and data points. `plot` adds this to the layout under construction. `toFile` from the backend renders the layout to the specified file. `def` specifies to use default rendering parameters. For the cairo backend this means an 800x600 image in PNG format.
 
 The monadic nature of the API become apparent when more than one item is plotted:
 
