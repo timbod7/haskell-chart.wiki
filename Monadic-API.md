@@ -25,8 +25,8 @@ The layout  being generated is part of the state. This means that the state mona
 
 ```
 main = toFile def "test.png" $ do
-    layout . layout_title .= "AM Modulation"
-    layout . layout_all_font_styles . font_size %= (*1.5)
+    layout_title .= "AM Modulation"
+    layout_all_font_styles . font_size %= (*1.5)
     plot (line "lines" [signal [0,(0.5)..400]])
     plot (points "points" (signal [0,7..400]))
 ```
@@ -48,7 +48,7 @@ All of the examples above construct a `Layout` and then render it. A value of ty
 
 ```
 main = toFile def "test.png" $ do
-    layout . layoutlr_title .= "AM Modulation"
+    layoutlr_title .= "AM Modulation"
     plotLeft (line "data 1" [signal [0,(0.5)..400]])
     plotRight (line "data 2" [signal2 [0,(0.5)..400]])
 ```
