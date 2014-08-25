@@ -44,7 +44,17 @@ main = toFile outProps "test.pdf" $ do
 ```
 will produce a PDF file.
 
-All of the examples above construct a `Layout` and then render it.
+All of the examples above construct a `Layout` and then render it. A value of type `Layout x y` represents a chart with the associated types for the x and y axes. A value of type `LayoutLR x yl yr` supports two types of y values, one for the left axis, one for the right. Variants of the `plot` function are used to support this:
+
+```
+main = toFile def "test.png" $ do
+    layout . layoutlr_title .= "AM Modulation"
+    plotLeft (line "data 1" [signal [0,(0.5)..400]])
+    plotRight (line "data 2" [signal2 [0,(0.5)..400]])
+```
+
+Note that there is no overloading of the lenses to access layout values, hence `layoutlr_title` above.
+
 
   
 
