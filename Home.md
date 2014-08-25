@@ -99,6 +99,7 @@ Thanks to following for contributing patches:
   * Dimitris Karangelos 
   * Jan Bracker
   * Ben Gamari
+  * Douglas Burke
   * Anton Vorontsov
 
 # Contact
