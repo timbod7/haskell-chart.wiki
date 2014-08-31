@@ -1,3 +1,95 @@
+## Version 1.3
+
+### Added Vector field plots
+
+There is an [example plot](wiki/example12) in the gallery. Thanks
+to Anton Vorontsov for the contribution.
+
+### New State module
+
+A new API for constructing charts, based upon a state monad. This
+is to replace the existing Graphics.Rendering.Chart.Simple
+module. The wiki contains an [overview of the API](wiki/Monadic-API).
+Also, the code behind several of the example charts in the gallery
+has been updated to use this API.
+
+### New Easy Module
+
+This module exports all key chart components (including the new State
+module) as well as these some key external components required to use the API:
+
+  * Control.Lens
+  * Data.Default.Class
+  * Data.Colour
+  * Data.Colour.Names
+
+It also includes some helper functions to facilitate constructing
+scatter, line, and bar charts.
+
+### The Simple module has been deprecated.
+
+The new Easy module is intended to replace Simple. All functions in
+the Simple module have been marked as deprecated, and will be removed
+in a future release.
+
+### API changes
+
+Several (minor) changes have been made to improve the consistency
+and composability of the API.
+
+These previously deprecated functions are removed. The def 
+value from the Data.Default.Class should be used instead:
+
+   * defaultLinearAxis
+   * defaultLogAxis
+   * defaultAxisStyle
+   * defaultFontStyle
+   * defaultPointStyle
+   * defaultPlotAnnotation
+   * defaultAreaSpots
+   * defaultAreaSpots4D
+   * defaultPlotBars
+   * defaultPlotCandle
+   * defaultPlotErrBars
+   * defaultPlotFillBetween
+   * defaultPlotLines
+   * defaultPieLayout
+   * defaultPieChart
+   * defaultPieItem
+   * defaultPlotPoints
+   * defaultLayoutAxis
+   * defaultStackedLayouts
+   * defaultLegendStyle
+
+These previously deprecated functions are removed, replaced by the
+more general renderableToFile:
+
+   * renderableToPNGFile
+   * renderableToPDFFile
+   * renderableToPSFile
+   * renderableToSVGFile
+   * sparkLineToPDF
+   * sparkLineToPNG
+
+The deprecated CRender type alias has been remoted. Use
+ChartBackend in its place.
+
+These definitions have been renamed:
+
+   * fill_colour -> fill_color
+   * setLayoutForeground -> layout_foreground
+   * updateAllAxesStyles -> layout_axes_styles
+   * setLayoutLRForeground -> layoutlr_foreground
+   * updateAllAxesStylesLR -> layoutlr_axes_styles
+
+The renderableToFile function present in both the Chart and Diagrams
+backend has had it's parameters reordered, making the function more
+usefullly composable:
+
+```haskell
+renderableToFile :: FileOptions -> FilePath -> Renderable a -> IO (PickFn a)
+```
+
 ## Version 1.1
 
 Thanks go to Jan Bracker for his summer of code contributions to this
