@@ -23,7 +23,7 @@ fbetween label color vals = liftEC $ do
 
 cline label color vals = liftEC $ do
   plot_lines_style .= lineStyle 2 color
-  plot_lines_values .= [[ (d, cl) | (d,(lo,op,cl,hi)) <- vals]]
+  plot_lines_values .= [ [ (d, cl) | (d,(lo,op,cl,hi)) <- vals] ]
   plot_lines_title  .= label
 
 candle label color vals = liftEC $ do
