@@ -48,6 +48,7 @@ Click on the example to enlarge and view it's haskell source.
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example9_small.png)](wiki/example 9)
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example10_small.png)](wiki/example 10)
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example11_small.png)](wiki/example 11)
+[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example12_small.png)](wiki/example 12)
 
 # Documentation
 
