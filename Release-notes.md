@@ -2,7 +2,7 @@
 
 ### Added Vector field plots
 
-There is an [example plot](example12) in the gallery. Thanks
+There is an [example plot](example-12) in the gallery. Thanks
 to Anton Vorontsov for the contribution.
 
 ### New State module
