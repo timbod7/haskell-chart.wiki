@@ -25,7 +25,7 @@ main = toFile def "example8_big.png" $ do
   layout_foreground .= (opaque black)
   layout_left_axis_visibility . axis_show_ticks .= False
 
-  plot (line "price 1" [[ (d,v) | (d,v,_) <- prices1]] )
+  plot (line "price 1" [ [ (d,v) | (d,v,_) <- prices1] ] )
 
   plot $ liftEC $ do
     area_spots_4d_title .= "random value"
