@@ -67,7 +67,7 @@ various backend combinations.
 
 # Download and Installation
 
-The stable version of the library is available from hackages. To
+The stable version of the library is available from hackage. To
 install the core library and the diagrams backend:
 
     cabal update
