@@ -18,8 +18,8 @@ main = toFile def "example2_big.png" $ do
     layoutlr_title .= "Price History"
     layoutlr_left_axis . laxis_override .= axisGridHide
     layoutlr_right_axis . laxis_override .= axisGridHide
-    plotLeft (line "price 1" [[ (d,v) | (d,v,_) <- prices']])
-    plotRight (line "price 2" [[ (d,v) | (d,_,v) <- prices']])
+    plotLeft (line "price 1" [ [ (d,v) | (d,v,_) <- prices'] ])
+    plotRight (line "price 2" [ [ (d,v) | (d,_,v) <- prices'] ])
 ```
 
 Here is equivalent code without using the Easy helper functions and monadic stateful API:
@@ -43,12 +43,12 @@ chart = toRenderable layout
   where
 
     price1 = plot_lines_style . line_color .~ opaque blue
-           $ plot_lines_values .~ [[ (d,v) | (d,v,_) <- prices']]
+           $ plot_lines_values .~ [ [ (d,v) | (d,v,_) <- prices'] ]
            $ plot_lines_title .~ "price 1"
            $ def
 
     price2 = plot_lines_style . line_color .~ opaque green
-           $ plot_lines_values .~ [[ (d,v) | (d,_,v) <- prices']]
+           $ plot_lines_values .~ [ [ (d,v) | (d,_,v) <- prices'] ]
            $ plot_lines_title .~ "price 2"
            $ def
 
