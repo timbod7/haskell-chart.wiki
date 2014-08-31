@@ -17,7 +17,7 @@ main = toFile def "example1_big.png" $ do
     plot (points "am points" (signal [0,7..400]))
 ```
 
-Here is equivalent code without using the monadic stateful API:
+Here is equivalent code without using the Easy helper functions and monadic stateful API:
 
 ```haskell
 import System.Environment(getArgs)
