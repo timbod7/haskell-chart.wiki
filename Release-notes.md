@@ -2,14 +2,14 @@
 
 ### Added Vector field plots
 
-There is an [example plot](wiki/example12) in the gallery. Thanks
+There is an [example plot](example12) in the gallery. Thanks
 to Anton Vorontsov for the contribution.
 
 ### New State module
 
 A new API for constructing charts, based upon a state monad. This
 is to replace the existing Graphics.Rendering.Chart.Simple
-module. The wiki contains an [overview of the API](wiki/Monadic-API).
+module. The wiki contains an [overview of the API](Monadic-API).
 Also, the code behind several of the example charts in the gallery
 has been updated to use this API.
 
