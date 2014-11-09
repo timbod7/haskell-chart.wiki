@@ -45,5 +45,5 @@ chart = toRenderable layout
            $ layout_plots .~ [toPlot circleP]
            $ def
 
-main = renderableToFile def chart "example7_big.png"
+main = renderableToFile def "example7_big.png" chart
 ```

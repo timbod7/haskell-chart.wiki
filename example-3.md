@@ -60,5 +60,5 @@ chart = toRenderable layout
            $ def
 
 
-main = renderableToFile def chart "example4_big.png"
+main = renderableToFile def "example4_big.png" chart
 ```

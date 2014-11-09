@@ -78,5 +78,5 @@ chart lwidth = toRenderable layout
               $ line_color .~ opaque blue
               $ def
 
-main = renderableToFile def (chart 0.25) "example8_big.png"
+main = renderableToFile def "example8_big.png" (chart 0.25)
 ```

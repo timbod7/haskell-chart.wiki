@@ -50,5 +50,5 @@ chart = toRenderable layout
                               toPlot sinusoid2]
            $ def
 
-main = renderableToFile def chart "example1_big.png"
+main = renderableToFile def "example1_big.png" chart
 ```

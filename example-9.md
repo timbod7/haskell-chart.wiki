@@ -127,5 +127,5 @@ chart = toRenderable layout
                        $ line_color .~ opaque colour
                        $ def
 
-main = renderableToFile def chart "example9_big.png"
+main = renderableToFile def "example9_big.png" chart
 ```
