@@ -35,7 +35,9 @@ create simple interactivity.
 
 # Gallery
 
-Click on the example to enlarge and view it's haskell source.
+Click on the example below to enlarge and view it's haskell source.
+
+_(Images in the github wiki are currently broken - working on a fix. See code on the examples pages)_
 
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example1_small.png)](wiki/example 1)
 [![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example2_small.png)](wiki/example 2)
