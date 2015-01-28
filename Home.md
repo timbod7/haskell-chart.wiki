@@ -37,20 +37,18 @@ create simple interactivity.
 
 Click on the example below to enlarge and view it's haskell source.
 
-_(Images in the github wiki are currently broken - working on a fix. See code on the examples pages)_
-
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example1_small.png)](wiki/example 1)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example2_small.png)](wiki/example 2)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example3_small.png)](wiki/example 3)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example4_small.png)](wiki/example 4)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example5_small.png)](wiki/example 5)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example6_small.png)](wiki/example 6)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example7_small.png)](wiki/example 7)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example8_small.png)](wiki/example 8)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example9_small.png)](wiki/example 9)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example10_small.png)](wiki/example 10)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example11_small.png)](wiki/example 11)
-[![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example12_small.png)](wiki/example 12)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example1_small.png)](wiki/example 1)
+[![](https://github.com/timbod7/haskell-chart/wiki/mages/example2_small.png)](wiki/example 2)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example3_small.png)](wiki/example 3)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example4_small.png)](wiki/example 4)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example5_small.png)](wiki/example 5)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example6_small.png)](wiki/example 6)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example7_small.png)](wiki/example 7)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example8_small.png)](wiki/example 8)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example9_small.png)](wiki/example 9)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example10_small.png)](wiki/example 10)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example11_small.png)](wiki/example 11)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example12_small.png)](wiki/example 12)
 
 # Documentation
 
