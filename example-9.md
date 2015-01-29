@@ -1,6 +1,6 @@
 This chart:
 
-![](https://raw.github.com/wiki/timbod7/haskell-chart/images/example9.png)
+![](https://github.com/timbod7/haskell-chart/wiki/images/example9.png)
 
 was produced by this code:
 
