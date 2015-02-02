@@ -105,6 +105,6 @@ Thanks to following for contributing patches:
 
 # Contact
 
-The [Mailing List](http://projects.haskell.org/cgi-bin/mailman/listinfo/chart).
+The [Mailing List](http://projects.haskell.org/cgi-bin/mailman/listinfo/chart) sees little traffic now. Most communications happens via the github issue tracker. Feel free to use either.
 
-Github pull requests welcome! 
+Pull requests welcome! 
