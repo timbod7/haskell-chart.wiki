@@ -15,7 +15,7 @@ New plot types can be easily defined, either directly in user code, or
 contributed as additions to the library.
 
 ### Strongly Typed
-A layout is parameterised in the API by the types of it's axes. Numeric
+A layout is parameterised in the API by the types of its axes. Numeric
 types are supported, of course, but also DateTime and indexed
 values. Lenses are used to simplify access to the data model.
 
@@ -35,7 +35,7 @@ create simple interactivity.
 
 # Gallery
 
-Click on the example below to enlarge and view it's haskell source.
+Click on the example below to enlarge and view its haskell source.
 
 [![](https://github.com/timbod7/haskell-chart/wiki/images/example1_small.png)](wiki/example 1)
 [![](https://github.com/timbod7/haskell-chart/wiki/mages/example2_small.png)](wiki/example 2)
