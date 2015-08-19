@@ -27,19 +27,20 @@ defaultEnv :: AlignmentFns -> CEnv
 runBackend :: CEnv -> ChartBackend a -> Graphics.Rendering.Cairo.Render a
 ```
 
-As a convenience the module also offers some utilities to get started quickly:
+But these are fairly low level functions that assume you want to be working with cairo output directly. As a convenience the module also offers some utilities to get started quickly:
 
 ```haskell
-data CairoBackend = CairoPNG | CairoSVG | CairoPS | CairoPDF
-renderToFile :: ChartBackend a -> CairoBackend -> Int -> Int -> FilePath -> IO ()
+data FileFormat = PNG | SVG | PS| PDF
 
-renderableToPNGFile :: Renderable a -> Int -> Int -> FilePath -> IO (PickFn a)
-renderableToPDFFile :: Renderable a -> Int -> Int -> FilePath -> IO ()
-renderableToPSFile  :: Renderable a -> Int -> Int -> FilePath -> IO ()
-renderableToSVGFile :: Renderable a -> Int -> Int -> FilePath -> IO ()
+data FileOptions = FileOptions {
+  _fo_size :: (Int,Int),
+  _fo_format :: FileFormat
+}
+
+renderableToFile :: FileOptions -> FilePath -> Renderable a -> IO (PickFn a)
 ```
 
-`renderToFile` offers to render a `ChartBackend` instance to a file of `CairoBackend` type with the given width and height. Most of the time charts are produced in form of `Renderable`s. This is why the other four functions are also offered to write a `Renderable` to a file directly. They also handle creating the environment themselves.
+`FileOptions` has a `Default` instance, so that `renderableToFile def r` will produce a 800x600 PNG output file of the Renderable `r`. Generally chart are produced as Renderables, or there are appropriate conversion functions.
 
 Have a look at [this example](https://github.com/timbod7/haskell-chart/wiki/example-5) to see how this works in action.
 
