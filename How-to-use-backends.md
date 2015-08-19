@@ -40,7 +40,7 @@ data FileOptions = FileOptions {
 renderableToFile :: FileOptions -> FilePath -> Renderable a -> IO (PickFn a)
 ```
 
-`FileOptions` has a `Default` instance, so that `renderableToFile def r` will produce a 800x600 PNG output file of the Renderable `r`. Generally chart are produced as Renderables, or there are appropriate conversion functions.
+`FileOptions` has a `Default` instance, so that `renderableToFile def path r` will produce a 800x600 PNG output file of the Renderable `r`. Generally chart are produced as Renderables, or there are appropriate conversion functions.
 
 Have a look at [this example](https://github.com/timbod7/haskell-chart/wiki/example-5) to see how this works in action.
 
@@ -58,25 +58,27 @@ A configuration environment can be created using `defaultEnv` function. Afterwar
 
 ```haskell
 defaultEnv :: AlignmentFns -> Double -> Double -> IO (DEnv b)
-runBackend :: (...) => DEnv b -> ChartBackend a -> (Diagram b R2, a)
+runBackend :: (...) => DEnv (N b) -> ChartBackend a -> (D.QDiagram b V2 (N b) Any, a)
 ```
+The width and height of the final output has to be supplied to `defaultEnv`. Creating an environment is a `IO` operation since this caches the available fonts for later (pure) use inside the produces diagram.
 
-The width and height of the final output has to be supplied to `defaultEnv`. Creating an environment is a `IO` operation since this caches the available fonts for latter (pure) use inside the produces diagram.
-
-As a convenience the module also offers some utilities to get started quickly:
+As a convenience the module also offers utilities to get started quickly:
 
 ```haskell
-runBackendR :: (...) => DEnv b -> Renderable a -> (Diagram b R2, PickFn a)
+runBackendR :: (...) => DEnv (N b) -> Renderable a -> (D.QDiagram b V2 (N b) Any, PickFn a)
 
-renderableToSVG       :: Renderable a -> Double -> Double -> IO (Text.Blaze.Svg11.Svg, PickFn a)
-renderableToSVGString :: Renderable a -> Double -> Double -> IO (Data.ByteString.Lazy.ByteString, PickFn a)
-renderableToSVGFile   :: Renderable a -> Double -> Double -> FilePath -> IO (PickFn a)
-renderableToEPSFile   :: Renderable a -> Double -> Double -> FilePath -> IO (PickFn a)
+data FileFormat = EPS| SVG | SVG_EMBEDDED
+
+data FileOptions = FileOptions {
+  _fo_size :: (Double,Double),
+  _fo_format :: FileFormat,
+  _fo_fonts :: IO (FontSelector Double)
+}
+
+renderableToFile :: FileOptions -> FilePath -> Renderable a -> IO (PickFn a)
 ```
 
-Most of the time charts are produced in form of `Renderable`s. This is why the utilities take a `Renderable` instead of a `ChartBackend`. `runBackendR` does the same a `runBackend` but takes a `Renderable` instead of a `ChartBackend`. The `renderableToSVG` and `renderableToSVGString` produce a SVG, either as `Svg` or as `ByteString`. Like this the diagrams can be embedded into other SVG documents. The last two function write the result to a SVG or EPS file directly.
-
-There are also primed versions of the last four function that take a custom `DEnv` instead of width and height as arguments. This is useful to share the environment between multiple call to prevent loading the fonts more then once.
+Most of the time charts are produced in form of `Renderable`s. This is why the utilities take a `Renderable` instead of a `ChartBackend`. `FileOptions` has a `Default` instance, such that `renderableToFile def path r` will write the given Renderable to a 800x600 svg file, with sans serif fonts.
 
 Here is a complete example of how to use this backend:
 
@@ -102,8 +104,8 @@ chart = toRenderable layout
            $ pie_plot . pie_data .~ map pitem values
            $ def
 
-main1 ["svg"] = renderableToSVGFile chart 800 600 "example5.svg"
-main1 ["eps"] = renderableToEPSFile chart 800 600 "example5.eps"
+main1 ["svg"] = renderableToFile def "example5.svg" chart
+main1 ["eps"] = renderableToFile def{_fo_format=EPS} "example5.eps" chart
 
 main = getArgs >>= main1
 ```
