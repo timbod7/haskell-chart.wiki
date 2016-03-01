@@ -7,3 +7,14 @@ chart = do
     layout_y_axis . laxis_generate .= scaledAxis def (-10,80)
     ...
 ```
+
+#### 2. How do I render more than one chart on a page?
+
+There are two mechanisms for this:
+
+The `StackedLayouts` type represents a vertical stack of charts (ie 1xN) all with a consistent x axis type and range. An example of its use can be found in the [test suite][stack-example].
+
+Alternatively, an arbitrary collection of charts of any type can be displayed in a grid. See [the example][example13] elsewhere in the wiki.
+
+[stack-example]:https://github.com/timbod7/haskell-chart/blob/master/chart-tests/tests/Tests.hs#L223
+[example13]:https://github.com/timbod7/haskell-chart/wiki/example%2013
