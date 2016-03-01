@@ -35,8 +35,8 @@ normcdf x | x < 0 = 1 - w
 bsChart :: Double -> Double -> Double -> Layout Double Double
 bsChart t r v = execEC $ do
     layout_y_axis . laxis_generate .= scaledAxis def (-10,80)
-    plot $ line "" [[(s,blackScholesCall s 100 0.001 r v) | s <- ss]]
-    plot $ line lbl [[(s,blackScholesCall s 100 t r v) | s <- ss]]
+    plot $ line "" [ [(s,blackScholesCall s 100 0.001 r v) | s <- ss] ]
+    plot $ line lbl [ [(s,blackScholesCall s 100 t r v) | s <- ss] ]
   where    
     ss = [50,51..150]
     lbl = "t = " ++ show t ++ ", r = " ++ show r
