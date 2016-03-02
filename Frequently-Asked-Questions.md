@@ -16,5 +16,11 @@ The `StackedLayouts` type represents a vertical stack of charts (ie 1xN) all wit
 
 Alternatively, an arbitrary collection of charts of any type can be displayed in a grid. See [the example][example13] elsewhere in the wiki.
 
+#### 3. In what ways can I customize a chart?
+
+The `Layout` data type captures all the information about a chart, so understanding it (and its contained values) is key to controlling the visual appearance of a chart. The repo contains an [example script][example-cust] that shows some of the customizations that can be made.
+
+
 [stack-example]:https://github.com/timbod7/haskell-chart/blob/master/chart-tests/tests/Tests.hs#L223
 [example13]:https://github.com/timbod7/haskell-chart/wiki/example%2013
+[example-cust]:https://github.com/timbod7/haskell-chart/blob/master/wiki-examples/example1-m-customise.hs
