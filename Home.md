@@ -38,7 +38,7 @@ create simple interactivity.
 Click on the example below to enlarge and view its haskell source.
 
 [![](https://github.com/timbod7/haskell-chart/wiki/images/example1_small.png)](wiki/example 1)
-[![](https://github.com/timbod7/haskell-chart/wiki/mages/example2_small.png)](wiki/example 2)
+[![](https://github.com/timbod7/haskell-chart/wiki/images/example2_small.png)](wiki/example 2)
 [![](https://github.com/timbod7/haskell-chart/wiki/images/example3_small.png)](wiki/example 3)
 [![](https://github.com/timbod7/haskell-chart/wiki/images/example4_small.png)](wiki/example 4)
 [![](https://github.com/timbod7/haskell-chart/wiki/images/example5_small.png)](wiki/example 5)
