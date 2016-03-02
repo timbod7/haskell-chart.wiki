@@ -1,4 +1,4 @@
-#### 1. In what ways can I customize a chart?
+#### 1. How can I customize a chart?
 
 The `Layout` data type captures all the information about a chart, so understanding it (and its contained values) is key to controlling the visual appearance of a chart. The repo contains an [example script][example-cust] that shows some of the customizations that can be made.
 
