@@ -4,7 +4,7 @@ This chart
 
 was produced by this code:
 
-```
+```haskell
 import Control.Monad(void)
 import Graphics.Rendering.Chart
 import Graphics.Rendering.Chart.Easy
