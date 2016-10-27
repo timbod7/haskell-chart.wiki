@@ -53,14 +53,15 @@ Click on the example below to enlarge and view its haskell source.
 
 # Documentation
 
+There are some [basic instructions](wiki/Getting-started) on getting up and running using the stack tool.
+
 The haddock API documentation is available from hackage:
 
 * [Chart](http://hackage.haskell.org/package/Chart). 
 * [Chart-cairo](http://hackage.haskell.org/package/Chart-cairo)
 * [Chart-diagrams](http://hackage.haskell.org/package/Chart-diagrams)
 
-A [FAQ](wiki/Frequently-Asked-Questions) is under construction, and there is [a page](wiki/How-to-use-backends) on configuring and using the
-various backend combinations.
+A [FAQ](wiki/Frequently-Asked-Questions) is under construction, and there is [a page](wiki/How-to-use-backends) on configuring and using the various backend combinations.
 
 # Release Notes
 
