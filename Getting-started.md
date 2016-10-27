@@ -1,4 +1,4 @@
-Here's some minimal instructions to get up and running with Chart:
+Here's some minimal instructions to get the Chart library up and running.
 
 Follow the [installation instructions][1] for the haskell stack tool.
 
