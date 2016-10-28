@@ -36,7 +36,7 @@ main = toFile def "mychart.svg" $ do
 and generate the output file with
 
 ```
-stack run-ghci mychart.hs
+stack runghc mychart.hs
 ```
 
 Note that this example uses the [diagrams backend][2]. This backend
