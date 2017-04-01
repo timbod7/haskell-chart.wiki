@@ -37,19 +37,31 @@ create simple interactivity.
 
 Click on the example below to enlarge and view its haskell source.
 
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example1_small.png)](wiki/example 1)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example2_small.png)](wiki/example 2)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example3_small.png)](wiki/example 3)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example4_small.png)](wiki/example 4)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example5_small.png)](wiki/example 5)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example6_small.png)](wiki/example 6)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example7_small.png)](wiki/example 7)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example8_small.png)](wiki/example 8)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example9_small.png)](wiki/example 9)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example10_small.png)](wiki/example 10)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example11_small.png)](wiki/example 11)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example12_small.png)](wiki/example 12)
-[![](https://github.com/timbod7/haskell-chart/wiki/images/example13_small.png)](wiki/example 13)
+![](https://github.com/timbod7/haskell-chart/wiki/images/example1_small.png)[[Example 1|example 1]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example2_small.png)[[Example 2|example 2]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example3_small.png)[[Example 3|example 3]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example4_small.png)[[Example 4|example 4]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example5_small.png)[[Example 5|example 5]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example6_small.png)[[Example 6|example 6]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example7_small.png)[[Example 7|example 7]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example8_small.png)[[Example 8|example 8]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example9_small.png)[[Example 9|example 9]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example10_small.png)[[Example 10|example 10]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example11_small.png)[[Example 11|example 11]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example12_small.png)[[Example 12|example 12]]
+
+![](https://github.com/timbod7/haskell-chart/wiki/images/example13_small.png)[[Example 13|example 13]]
 
 # Documentation
 
