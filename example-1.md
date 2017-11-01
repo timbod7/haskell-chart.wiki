@@ -36,7 +36,7 @@ chart = toRenderable layout
     am :: Double -> Double
     am x = (sin (x*3.14159/45) + 1) / 2 * (sin (x*3.14159/5))
 
-    sinusoid1 = plot_lines_values .~ [[ (x,(am x)) | x &lt;- [0,(0.5)..400]]]
+    sinusoid1 = plot_lines_values .~ [[ (x,(am x)) | x <- [0,(0.5)..400]]]
               $ plot_lines_style  . line_color .~ opaque blue
               $ plot_lines_title .~ "am"
               $ def
