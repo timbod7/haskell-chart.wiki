@@ -1,4 +1,4 @@
-A a library for rendering 2D charts from haskell.
+A library for rendering 2D charts from haskell.
 
 # Features
 
