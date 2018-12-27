@@ -68,6 +68,7 @@ Click on the example below to enlarge and view its Haskell source.
 ![](https://github.com/timbod7/haskell-chart/wiki/images/example10_small.png)
 
 [[Example 11|example 11]]<br>
+Complete working project of this example: https://github.com/chrissound/HaskellChartBarGraphExample
 ![](https://github.com/timbod7/haskell-chart/wiki/images/example11_small.png)
 
 [[Example 12|example 12]]<br>
