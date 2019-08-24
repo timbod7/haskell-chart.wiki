@@ -82,7 +82,7 @@ You can find the location of versions on `zlib1.dll` on the `PATH` in the stack 
 stack exec where -- zlib1.dll
 ````
 
-The solution is to replace each out-of-date `zlib1.dll` with the more up-to-date version provided by MSYS2.
+The solution is to replace each out-of-date `zlib1.dll` with the more up-to-date version provided by MSYS2. It is a good idea first to make a backup of the file being replaced (for example, by renaming it with `.old` added to the file name), in case the replacement has an adverse effect.
 
 [1]:https://docs.haskellstack.org/en/stable/install_and_upgrade/
 [2]:https://hackage.haskell.org/package/Chart-diagrams
