@@ -71,7 +71,7 @@ pacman -S -q --noconfirm mingw64/mingw-w64-x86_64-pkg-config mingw64/mingw-w64-x
 
 The DLL build of zlib is named `zlib1.dll`. zlib has developed over time and later versions of `zlib1.dll` export functions that are not available in earlier versions.
 
-In particular, at the time of writing, the version of GHC installed by stack includes version 1.2.8 of zlib released in April 2003. The version provided by MSYS2 is 1.2.11 released in January 2017.
+In particular, at the time of writing, the version of GHC installed by stack (GHC version 8.6.5) includes version 1.2.8 of zlib released in April 2003. The version provided by MSYS2 is 1.2.11 released in January 2017.
 
 Unfortunately, the stack environment _prefixes_ its out of date version of `zlib1.dll` to the `PATH` environment variable.
 
