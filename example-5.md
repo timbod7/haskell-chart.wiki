@@ -18,7 +18,7 @@ pitem (s,v,o) = pitem_value .~ v
               $ def
 
 main = toFile def "example5_big.png" $ do
-  pie_title .= "Relative Population"
+  pie_title .= "Relative Populations"
   pie_plot . pie_data .= map pitem values
 ```
 
