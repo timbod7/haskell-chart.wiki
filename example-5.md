@@ -41,7 +41,7 @@ chart = toRenderable layout
                   $ pitem_offset .~ o
                   $ def
 
-    layout = pie_title .~ "Relative Population"
+    layout = pie_title .~ "Relative Populations"
            $ pie_plot . pie_data .~ map pitem values
            $ def
 
