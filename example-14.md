@@ -1,6 +1,6 @@
 It's possible to plot text on chart using [`Plot.Annotation`](https://hackage.haskell.org/package/Chart-1.8/docs/Graphics-Rendering-Chart-Plot-Annotation.html):
 
-![annotation chart](http://i.imgur.com/PnGbWrq.png)
+![annotation chart](https://github.com/timbod7/haskell-chart/wiki/images/example14.png)
 
 ```haskell
 import Graphics.Rendering.Chart

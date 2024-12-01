@@ -77,6 +77,10 @@ Complete working project of this example: https://github.com/chrissound/HaskellC
 [[Example 13|example 13]]<br>
 ![](https://github.com/timbod7/haskell-chart/wiki/images/example13_small.png)
 
+[[Example 14|example 14]]<br>
+![](https://github.com/timbod7/haskell-chart/wiki/images/example14_small.png)
+
+
 # Documentation
 
 There are some [basic instructions](wiki/Getting-started) on getting up and running using the stack tool.
