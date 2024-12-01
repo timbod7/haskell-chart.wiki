@@ -80,6 +80,8 @@ Complete working project of this example: https://github.com/chrissound/HaskellC
 [[Example 14|example 14]]<br>
 ![](https://github.com/timbod7/haskell-chart/wiki/images/example14_small.png)
 
+[[Example 15|example 15]]<br>
+![](https://github.com/timbod7/haskell-chart/wiki/images/example15_small.png)
 
 # Documentation
 
